@@ -7,7 +7,7 @@ This is a list of modules that you can add into your own PrestaShop.
 ## Open source projects
 
 * [202ecommerce/PayPal](https://github.com/202ecommerce/paypal) This is a complete PayPal integration (supports 8.x). :warning: Warning: this claims to be an official "module" from PayPal, but no evidence is provided of it being official.
-* 
+* [ZWJKFLC/PrestaShop Stapleport](https://github.com/ZWJKFLC/prestashop-stapleport) Collect payment gateway for signed-in, single-package USD orders (8.2.9 and 9.x, PHP 8.1+). Includes testnet checkout.
 
 
 
